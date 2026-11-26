@@ -1,0 +1,89 @@
+2026-11-11 15:41:14,854 INFO HTTP "OPTIONS /state HTTP/1.1" 204 -
+2026-11-11 15:41:14,855 INFO HTTP "OPTIONS /state HTTP/1.1" 204 -
+2026-11-11 15:41:14,857 INFO Received state request: {'state': 'listening'}
+2026-11-11 15:41:14,858 INFO Received state request: {'state': 'listening'}
+2026-11-11 15:41:14,863 INFO Applied state: listening
+2026-11-11 15:41:14,863 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:14,895 INFO Applied state: listening
+2026-11-11 15:41:14,896 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:18,679 INFO Received state request: {'state': 'thinking'}
+2026-11-11 15:41:18,680 INFO Received state request: {'state': 'thinking'}
+2026-11-11 15:41:18,696 INFO Applied state: thinking
+2026-11-11 15:41:18,697 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:18,715 INFO Applied state: thinking
+2026-11-11 15:41:18,715 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:19,045 INFO Received state request: {'state': 'speaking'}
+2026-11-11 15:41:19,046 INFO Received state request: {'state': 'speaking'}
+2026-11-11 15:41:19,065 INFO Applied state: speaking
+2026-11-11 15:41:19,065 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:19,083 INFO Applied state: speaking
+2026-11-11 15:41:19,083 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:20,205 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:41:20,206 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:41:20,210 INFO Applied state: idle
+2026-11-11 15:41:20,210 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:20,259 INFO Applied state: idle
+2026-11-11 15:41:20,259 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:29,614 INFO Received state request: {'state': 'paused'}
+2026-11-11 15:41:29,634 INFO Applied state: paused
+2026-11-11 15:41:29,634 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:32,616 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:41:32,617 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:41:32,635 INFO Applied state: idle
+2026-11-11 15:41:32,635 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:32,670 INFO Applied state: idle
+2026-11-11 15:41:32,670 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:34,848 INFO Received state request: {'state': 'listening'}
+2026-11-11 15:41:34,867 INFO Applied state: listening
+2026-11-11 15:41:34,867 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:37,850 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:41:37,850 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:41:37,869 INFO Applied state: idle
+2026-11-11 15:41:37,870 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:37,887 INFO Applied state: idle
+2026-11-11 15:41:37,887 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:39,354 INFO Received state request: {'state': 'paused'}
+2026-11-11 15:41:39,379 INFO Applied state: paused
+2026-11-11 15:41:39,379 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:42,356 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:41:42,356 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:41:42,375 INFO Applied state: idle
+2026-11-11 15:41:42,376 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:42,407 INFO Applied state: idle
+2026-11-11 15:41:42,407 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:41:58,634 INFO Received state request: {'state': 'listening'}
+2026-11-11 15:41:58,674 INFO Applied state: listening
+2026-11-11 15:41:58,674 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:42:01,635 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:42:01,636 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:42:01,656 INFO Applied state: idle
+2026-11-11 15:42:01,656 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:42:01,688 INFO Applied state: idle
+2026-11-11 15:42:01,689 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:42:36,004 INFO Received state request: {'state': 'listening'}
+2026-11-11 15:42:36,005 INFO Received state request: {'state': 'listening'}
+2026-11-11 15:42:36,024 INFO Applied state: listening
+2026-11-11 15:42:36,024 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:42:36,061 INFO Applied state: listening
+2026-11-11 15:42:36,061 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:42:51,083 INFO Received state request: {'state': 'thinking'}
+2026-11-11 15:42:51,083 INFO Received state request: {'state': 'thinking'}
+2026-11-11 15:42:51,088 INFO Applied state: thinking
+2026-11-11 15:42:51,089 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:42:51,124 INFO Applied state: thinking
+2026-11-11 15:42:51,125 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:43:05,416 INFO Received state request: {'state': 'speaking'}
+2026-11-11 15:43:05,416 INFO Received state request: {'state': 'speaking'}
+2026-11-11 15:43:05,434 INFO Applied state: speaking
+2026-11-11 15:43:05,434 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:43:05,453 INFO Applied state: speaking
+2026-11-11 15:43:05,453 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:43:49,335 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:43:49,335 INFO Received state request: {'state': 'idle'}
+2026-11-11 15:43:49,340 INFO Applied state: idle
+2026-11-11 15:43:49,340 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:43:49,372 INFO Applied state: idle
+2026-11-11 15:43:49,372 INFO HTTP "POST /state HTTP/1.1" 200 -
+2026-11-11 15:44:40,942 INFO HTTP "OPTIONS /state HTTP/1.1" 204 -
+2026-11-11 15:44:40,944 INFO Received state request: {'state': 'paused'}
+2026-11-11 15:44:40,973 INFO Applied state: paused

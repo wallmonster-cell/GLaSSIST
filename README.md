@@ -1,5 +1,30 @@
 # ![blur](https://capsule-render.vercel.app/api?type=blur&height=300&color=gradient&text=GLaSSIST&strokeWidth=2&section=footer&reversal=true&fontAlign=50&stroke=E0E0E0&fontSize=55&textBg=false)
 
+First obviously huge thanks to Patryk for developing this project! 
+
+Below are a couple of my own modifications that hopefully some people will find useful. If there is demand hopefully Patryk will roll them into the main build.
+
+
+Modifications from Windows 3.10.1
+
+index.html modified to relay state changes to Open RGB relay service and on screen Three.js animations disabled. 
+
+Open RGB relay service (openrgb_status_service.py) that must be launched to relay state changes to an existing Open RGB installation. DEVICE_NAME on line 21 is currently mapped to my hardware and needs to be updated to point to you desired RGB device or devices as recognized by Open RGB. In theory should be possible to control lighting on any RGB device accessible to Open RGB. A RGB microphone or speakerphone should in theory be able to directly mimic the behavior of the big box smart home speakers. Color, brightness and lighting effects can all be modified on lines 23-69.
+
+Currently configured lighting effects:<br>
+Static green for wake word enabled<br>
+Static red for wake word disabled<br>
+Rotating blue for listening (Open RGB Ripple)<br>
+Rotating orange for processing (Open RGB Ripple)<br>
+Rotating purple for returning audio (Open RGB Ripple)<br>
+
+
+The above should all be possible to integrate by replacing the index.html and adding the service to an existing Glassist/Open RGB windows install. Additionally an optional executable file with a "ctrl + \" hotkey shortcut to toggle wake detection on and off is included. That functionality is currently compressed in the executable which would require unpacked and repacking the exe to modify the keyboard shortcut. In previous installs I tried adding some config options but there seems to be a pretty strict relationship between the settings GUI and .env which overrides unknown settings.
+<br>
+<br>
+<br>
+
+
 GLaSSIST turns a Windows or Linux computer into a desktop voice satellite for
 [Home Assistant](https://www.home-assistant.io/voice_control/) — because clicking through six
 dashboards to turn off a lamp gets old surprisingly fast. It listens through your microphone, sends
